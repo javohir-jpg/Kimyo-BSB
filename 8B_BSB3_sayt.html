@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8B BSB-3 | Tuproq va suv ifloslanishi</title>
+<style>
+:root{--g:#0f766e;--b:#0369a1;--bg:#f0fdfa;--c:#fff;--t:#0f172a;--y:#f59e0b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:var(--bg);color:var(--t);line-height:1.55}
+.dev{background:#0f172a;color:#fff;text-align:center;padding:8px;font-weight:700;letter-spacing:.5px}
+.dev span{color:var(--y)}
+header{background:linear-gradient(135deg,var(--g),var(--b));color:#fff;text-align:center;padding:34px 16px}
+header h1{margin:0;font-size:clamp(26px,5vw,44px)}header p{max-width:760px;margin:10px auto 0;opacity:.95}
+.badge{display:inline-block;background:var(--y);color:#000;font-weight:800;border-radius:20px;padding:4px 16px;margin-bottom:10px}
+nav{position:sticky;top:0;background:#fff;box-shadow:0 2px 8px #0002;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:8px;z-index:9}
+nav a{color:var(--g);text-decoration:none;font-weight:700;padding:6px 12px;border-radius:8px}nav a:hover{background:#ccfbf1}
+section{max-width:1000px;margin:0 auto;padding:28px 16px}
+h2{color:var(--g);border-left:6px solid var(--y);padding-left:10px}
+.card{background:var(--c);border-radius:14px;padding:18px;box-shadow:0 2px 10px #0001;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}
+th,td{padding:9px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:15px}th{background:var(--g);color:#fff}
+.tw{overflow-x:auto}.ill{text-align:center}.ill svg{max-width:100%;height:auto}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:10px 14px;background:var(--g);color:#fff;font-weight:700}
+button:hover{filter:brightness(1.1)}
+.gm{background:#fff;border:2px solid #99f6e4;color:var(--t);text-align:left;padding:14px}
+.gm b{display:block;color:var(--g)}.gm span{font-size:30px}
+.opt{display:block;width:100%;margin:6px 0;background:#e0f2fe;color:#0c4a6e;text-align:left}
+.ok{background:#bbf7d0!important;color:#14532d!important}.no{background:#fecaca!important;color:#7f1d1d!important}
+#arena{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 12px #0002;min-height:140px}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mem button{height:70px;background:#0369a1;font-size:15px;padding:4px}
+.mem .up{background:#fde68a;color:#000}.mem .done{background:#86efac;color:#000}
+.chip{display:inline-block;margin:4px;padding:8px 12px;background:#fef3c7;border:2px solid var(--y);border-radius:10px;cursor:pointer;font-weight:700}
+.bar{height:10px;background:#e2e8f0;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--y);width:0}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:20px;font-size:14px}
+.warn{background:#fef2f2;border-left:5px solid #dc2626}
+</style></head><body>
+<div class="dev">👨‍💻 Developer: <span>Eshonqulov J.</span></div>
+<header><div class="badge">8B sinf • BSB-3 • 2026-2027</div>
+<h1>🧪 Tuproq va suv ifloslanishi</h1>
+<p>Ion bog‘lanishli birikmalarni aniqlash va ekologik xavfsiz usullar bilan tozalash g‘oyasi</p></header>
+<nav><a href="#about">Loyiha</a><a href="#ions">Ionlar</a><a href="#detect">Aniqlash</a><a href="#clean">Tozalash</a><a href="#games">O‘yinlar</a><a href="#safe">Xavfsizlik</a></nav>
+
+<section id="about"><h2>📘 Loyiha haqida</h2>
+<div class="card"><p><b>Maqsad:</b> tuproq va suvni ifloslantiruvchi ion bog‘lanishli moddalarni aniqlash, ularning miqdorini baholash va ekologik xavfsiz tozalash usulini taklif etish.</p>
+<p>Ion bog‘lanish metall va metallmas atomlari orasida elektron o‘tishidan hosil bo‘ladi (masalan, Na⁺ va Cl⁻). Bunday birikmalar suvda ionlarga ajraladi, shuning uchun suv va tuproqda tez tarqaladi.</p></div>
+<div class="ill card"><svg viewBox="0 0 600 220" width="600"><rect width="600" height="220" fill="#e0f2fe" rx="12"/>
+<circle cx="500" cy="40" r="22" fill="#fbbf24"/><rect y="90" width="600" height="130" fill="#92400e" rx="0"/><rect y="90" width="600" height="14" fill="#16a34a"/>
+<rect x="60" y="20" width="60" height="50" fill="#64748b"/><rect x="85" y="0" width="12" height="25" fill="#475569"/><circle cx="92" cy="-5" r="0"/>
+<path d="M120 60 Q200 110 280 100" stroke="#7c3aed" stroke-width="6" fill="none"/><text x="190" y="85" font-size="13" fill="#6d28d9" font-weight="bold">chiqindi suv</text>
+<rect x="300" y="125" width="260" height="70" fill="#38bdf8" opacity=".8" rx="30"/><text x="330" y="165" font-size="15" fill="#fff" font-weight="bold">Yer osti suvi: Pb²⁺ Cu²⁺ NO₃⁻</text>
+<text x="20" y="205" font-size="13" fill="#fde68a">Tuproq qatlami</text></svg><p>Sanoat chiqindisi → tuproq → yer osti suvi</p></div></section>
+
+<section id="ions"><h2>⚛️ Asosiy ifloslantiruvchi ionlar</h2>
+<div class="tw"><table><tr><th>Ion</th><th>Manba</th><th>Zarari</th></tr>
+<tr><td>Pb²⁺ (qo‘rg‘oshin)</td><td>akkumulyator, bo‘yoq</td><td>asab va qon tizimiga zarar</td></tr>
+<tr><td>Cu²⁺ (mis)</td><td>galvanika, metallurgiya</td><td>suv jonzotlariga zaharli</td></tr>
+<tr><td>Cd²⁺ (kadmiy)</td><td>batareya, o‘g‘it</td><td>buyrak kasalliklari</td></tr>
+<tr><td>Fe³⁺ (temir)</td><td>zanglagan quvurlar</td><td>suv ta’mi, rangi buziladi</td></tr>
+<tr><td>NO₃⁻ (nitrat)</td><td>mineral o‘g‘itlar</td><td>bolalarda qon kasalligi xavfi</td></tr>
+<tr><td>SO₄²⁻ (sulfat)</td><td>kon va sanoat chiqindisi</td><td>suv qattiqligi, ich ketishi</td></tr>
+<tr><td>Cl⁻ (xlorid)</td><td>sho‘rlanish, tuz</td><td>tuproq sho‘rlanadi, hosil kamayadi</td></tr></table></div>
+<div class="grid">
+<div class="card ill"><svg viewBox="0 0 160 110" width="160"><circle cx="50" cy="55" r="30" fill="#f59e0b"/><text x="50" y="62" text-anchor="middle" font-size="20" font-weight="bold">Na⁺</text><circle cx="115" cy="55" r="38" fill="#22c55e"/><text x="115" y="62" text-anchor="middle" font-size="20" font-weight="bold">Cl⁻</text></svg><p>NaCl: ion bog‘lanish</p></div>
+<div class="card ill"><svg viewBox="0 0 120 130" width="120"><path d="M60 8 C20 60 15 80 40 110 C60 128 100 115 100 85 C100 60 80 40 60 8Z" fill="#38bdf8"/><text x="60" y="90" text-anchor="middle" fill="#fff" font-weight="bold">H₂O</text></svg><p>Ionlar suvda erib tarqaladi</p></div>
+<div class="card ill"><svg viewBox="0 0 160 110" width="160"><rect x="10" y="10" width="140" height="25" fill="#16a34a"/><rect x="10" y="35" width="140" height="30" fill="#92400e"/><rect x="10" y="65" width="140" height="35" fill="#57534e"/><text x="80" y="53" text-anchor="middle" fill="#fff" font-size="12">Pb²⁺ Cd²⁺ ↓</text></svg><p>Tuproq qatlamlari</p></div></div></section>
+
+<section id="detect"><h2>🔬 Ionlarni aniqlash (sifat reaksiyalari)</h2>
+<div class="tw"><table><tr><th>Aniqlanadigan ion</th><th>Reaktiv</th><th>Natija</th></tr>
+<tr><td>Cl⁻</td><td>AgNO₃</td><td>oq tvorogsimon cho‘kma AgCl</td></tr>
+<tr><td>SO₄²⁻</td><td>BaCl₂</td><td>oq cho‘kma BaSO₄</td></tr>
+<tr><td>Cu²⁺</td><td>NaOH</td><td>ko‘k cho‘kma Cu(OH)₂</td></tr>
+<tr><td>Fe³⁺</td><td>NaOH</td><td>qo‘ng‘ir cho‘kma Fe(OH)₃</td></tr>
+<tr><td>Pb²⁺</td><td>KI</td><td>sariq cho‘kma PbI₂</td></tr></table></div>
+<div class="card"><b>Miqdorni baholash:</b> cho‘kmani quritib tortish yoki cho‘kma loyqaligini standart eritmalar bilan solishtirish. Tuproq uchun namuna distillangan suv bilan aralashtirilib (1:5), filtrlanadi, so‘ng filtrat tahlil qilinadi.</div>
+<div class="card"><b>🧫 Tajriba g‘oyasi:</b> 3 ta stakan: toza suv, ifloslangan model eritma (CuSO₄), ifloslangan eritma + tabiiy filtr. Har birida NaOH qo‘shib, ko‘k cho‘kma miqdorini taqqoslang.</div></section>
+
+<section id="clean"><h2>🌿 Ekologik xavfsiz tozalash g‘oyasi</h2>
+<div class="grid">
+<div class="card"><h3>🎋 Bambuk ko‘miri</h3><p>G‘ovak tuzilishi og‘ir metall ionlarini yuzasiga yutadi (adsorbsiya).</p></div>
+<div class="card"><h3>🌱 Paxta tolasi</h3><p>Sellyuloza ionlarni ushlab qoladi, arzon va parchalanuvchi.</p></div>
+<div class="card"><h3>🧱 Loy (bentonit)</h3><p>Qatlamli tuzilishi kationlarni almashtirib ushlaydi.</p></div>
+<div class="card"><h3>🪨 Qum va shag‘al</h3><p>Mexanik qattiq zarrachalarni ajratadi.</p></div></div>
+<div class="card ill"><svg viewBox="0 0 300 260" width="260"><path d="M60 20h180l-50 80v60l-30 20v-80z" fill="none"/><rect x="90" y="10" width="120" height="30" fill="#a78bfa" rx="4"/><text x="150" y="30" text-anchor="middle" font-size="12">Iflos suv</text>
+<rect x="90" y="40" width="120" height="35" fill="#fde68a"/><text x="150" y="62" text-anchor="middle" font-size="12">Paxta</text>
+<rect x="90" y="75" width="120" height="40" fill="#78716c"/><text x="150" y="99" text-anchor="middle" font-size="12" fill="#fff">Bambuk ko‘miri</text>
+<rect x="90" y="115" width="120" height="40" fill="#b45309"/><text x="150" y="139" text-anchor="middle" font-size="12" fill="#fff">Loy</text>
+<rect x="90" y="155" width="120" height="35" fill="#d6d3d1"/><text x="150" y="177" text-anchor="middle" font-size="12">Qum</text>
+<rect x="90" y="200" width="120" height="40" fill="#38bdf8" rx="14"/><text x="150" y="225" text-anchor="middle" font-size="12" fill="#fff">Toza suv ✔</text></svg><p>Tabiiy ko‘p qatlamli filtr modeli</p></div>
+<div class="card"><b>Qo‘shimcha:</b> tuproq uchun fitoremediatsiya, ya’ni ionlarni o‘zlashtiruvchi o‘simliklar (kungaboqar, gorchitsa) ekish ham ekologik usul. Ishlatilgan sorbentni xavfsiz utilizatsiya qilish kerak.</div></section>
+
+<section id="games"><h2>🎮 Kimyoviy o‘yinlar (10 ta)</h2>
+<p>Bitta o‘yinni tanlang. Umumiy ball: <b id="tot">0</b></p>
+<div class="grid" id="menu"></div>
+<div id="arena" style="margin-top:16px">O‘yin tanlang 👆</div></section>
+
+<section id="safe"><h2>⚠️ Xavfsizlik</h2>
+<div class="card warn"><ul><li>Tajribada qo‘lqop, ko‘zoynak va xalat kiying.</li><li>Pb, Cd, Cu tuzlari zaharli, ularni og‘izga olmang.</li><li>Chiqindi eritmalarni kanalizatsiyaga to‘kmang, o‘qituvchi ko‘rsatgan idishga yig‘ing.</li><li>Namunalarni kattalar nazoratida oling.</li></ul></div>
+<h2>📚 Manbalar</h2><div class="card"><ul><li>8-sinf Kimyo darsligi (ion bog‘lanish bo‘limi)</li><li>JSST: ichimlik suvi sifati bo‘yicha qo‘llanma</li><li>Ekologiya va tabiatni muhofaza qilish bo‘yicha o‘quv materiallari</li></ul><small>Manbalarni referatingizda o‘zingiz aniq ko‘rsating (mualliflik halolligi).</small></div></section>
+<footer>8B sinf BSB-3 loyiha ishi • Developer: Eshonqulov J. • 2026-2027</footer>
+
+<script>
+const $=id=>document.getElementById(id);let TOT=0;
+const sh=a=>[...a].sort(()=>Math.random()-.5);
+function addScore(n){TOT+=n;$('tot').textContent=TOT}
+const G=[
+["🧠","Ion viktorina","mcq"],["✅","To‘g‘ri / Noto‘g‘ri","tf"],["⚡","Ion zaryadi","chg"],["🔗","Bog‘lanish turi","bond"],
+["🧪","Cho‘kma rangi","prec"],["🎋","Sorbent tanlash","sorb"],["🃏","Xotira: ion-nom","mem"],["🔤","So‘z topish","hang"],
+["🧩","Formula tuzish","form"],["🚰","Filtr tartibi","order"]];
+const B={
+mcq:[["Ion bog‘lanish qaysi atomlar orasida hosil bo‘ladi?",["Metall va metallmas","Ikkita metallmas","Ikkita metall","Faqat inert gazlar"],0],["NaCl tarkibidagi musbat ion?",["Cl⁻","Na⁺","H⁺","O²⁻"],1],["Ion birikmalar suvda nima hosil qiladi?",["Ionlar","Neytron","Gaz","Hech narsa"],0],["Kationning zaryadi qanday?",["Manfiy","Musbat","Neytral","O‘zgarmaydi"],1],["Qaysi birikma ion bog‘lanishli?",["CO₂","H₂O","MgO","O₂"],2],["Tuproq sho‘rlanishiga asosan qaysi ion sabab?",["Cl⁻","He","N₂","C"],0]],
+tf:[["Anion manfiy zaryadli ion.",1],["Ion birikmalar odatda gazsimon bo‘ladi.",0],["Pb²⁺ zaharli og‘ir metall ioni.",1],["Faol uglerod bambukdan olinishi mumkin.",1],["Ion kristall panjarali moddalar yuqori suyuqlanish haroratiga ega.",1],["Nitratlar tuproqda hech qachon to‘planmaydi.",0],["Elektron beruvchi atom kationga aylanadi.",1],["Distillangan suvda ko‘p ion bor.",0]],
+chg:[["Na",["+1","+2","-1","-2"],0],["Ca",["+1","+2","-1","-2"],1],["Cl",["+1","+2","-1","-2"],2],["O",["+1","+2","-1","-2"],3],["Al",["+3","+2","-1","-3"],0],["S (sulfid)",["+2","-2","-1","+1"],1]],
+bond:[["NaCl",["Ion","Kovalent"],0],["H₂O",["Ion","Kovalent"],1],["CaO",["Ion","Kovalent"],0],["CO₂",["Ion","Kovalent"],1],["KBr",["Ion","Kovalent"],0],["Cl₂",["Ion","Kovalent"],1],["MgCl₂",["Ion","Kovalent"],0]],
+prec:[["Cu²⁺ + NaOH",["Ko‘k","Oq","Sariq","Qo‘ng‘ir"],0],["Fe³⁺ + NaOH",["Ko‘k","Oq","Sariq","Qo‘ng‘ir"],3],["Pb²⁺ + KI",["Ko‘k","Oq","Sariq","Qo‘ng‘ir"],2],["Cl⁻ + AgNO₃",["Ko‘k","Oq","Sariq","Qo‘ng‘ir"],1],["SO₄²⁻ + BaCl₂",["Ko‘k","Oq","Sariq","Qo‘ng‘ir"],1]],
+sorb:[["Og‘ir metall ionlarini yutuvchi g‘ovak material",["Bambuk ko‘miri","Shisha","Plastmassa","Metall"],0],["Kationlarni almashtirib ushlaydi",["Loy (bentonit)","Moy","Spirt","Rezina"],0],["Arzon va parchalanuvchi tabiiy tola",["Paxta","Neylon","Polietilen","Alyuminiy"],0],["Iri qattiq zarrachalarni ajratadi",["Qum","Tuz","Shakar","Soda"],0]]};
+const MEM=[["Na⁺","Natriy"],["Cl⁻","Xlorid"],["Ca²⁺","Kalsiy"],["SO₄²⁻","Sulfat"],["Pb²⁺","Qo‘rg‘oshin"],["Cu²⁺","Mis"]];
+const WORDS=[["ION","zaryadlangan zarra"],["KATION","musbat ion"],["ANION","manfiy ion"],["SORBENT","yutuvchi material"],["FILTR","tozalash qurilmasi"],["CHOKMA","erimaydigan modda"],["ELEKTRON","manfiy zarracha"]];
+const FORM=[["Na⁺ + Cl⁻",["NaCl","Na₂Cl","NaCl₂"],0],["Ca²⁺ + Cl⁻",["CaCl","CaCl₂","Ca₂Cl"],1],["Mg²⁺ + O²⁻",["MgO","Mg₂O","MgO₂"],0],["Al³⁺ + Cl⁻",["AlCl","AlCl₂","AlCl₃"],2],["Na⁺ + SO₄²⁻",["NaSO₄","Na₂SO₄","Na(SO₄)₂"],1]];
+const ORDER=["Iflos suv quyiladi","Paxta (loyqa ajratiladi)","Bambuk ko‘miri (ionlar yutiladi)","Loy qatlami (kationlar ushlanadi)","Qum (yakuniy filtrlash)","Toza suv yig‘iladi"];
+
+function menu(){const m=$('menu');G.forEach((g,i)=>{const b=document.createElement('button');b.className='gm';b.innerHTML=`<span>${g[0]}</span><b>${i+1}. ${g[1]}</b>`;b.onclick=()=>start(i);m.appendChild(b)})}
+function start(i){$('arena').scrollIntoView({behavior:'smooth',block:'nearest'});const t=G[i][2];({mem:memory,hang:hangman,form:formula,order:ordering}[t]||(()=>quiz(t,i)))(i)}
+function head(i,x=''){return `<h3>${G[i][0]} ${G[i][1]} ${x}</h3>`}
+
+function quiz(t,i){let items=sh(B[t]),k=0,s=0;const A=$('arena');
+function show(){if(k>=items.length){addScore(s*10);A.innerHTML=head(i)+`<p>Natija: <b>${s}/${items.length}</b> (+${s*10} ball) 🎉</p><button onclick="start(${i})">Qayta o‘ynash</button>`;return}
+const q=items[k];let opts,ans,txt;
+if(t=='tf'){txt=q[0];opts=['To‘g‘ri','Noto‘g‘ri'];ans=q[1]?0:1}
+else if(t=='chg'){txt='Ionning zaryadi: '+q[0];opts=q[1];ans=q[2]}
+else if(t=='bond'){txt='Bog‘lanish turi: '+q[0];opts=q[1];ans=q[2]}
+else{txt=q[0];opts=q[1];ans=q[2]}
+const idx=opts.map((o,j)=>j);const ord=t=='tf'||t=='bond'?idx:sh(idx);
+A.innerHTML=head(i,`(${k+1}/${items.length})`)+`<p><b>${txt}</b></p><div class="bar"><i style="width:${k/items.length*100}%"></i></div>`+ord.map(j=>`<button class="opt" data-j="${j}">${opts[j]}</button>`).join('');
+A.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;A.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+if(j==ans){s++;b.classList.add('ok')}else{b.classList.add('no');A.querySelector(`[data-j="${ans}"]`).classList.add('ok')}
+setTimeout(()=>{k++;show()},800)})}
+show()}
+
+function memory(i){const cards=sh(MEM.flatMap((m,n)=>[[m[0],n],[m[1],n]]));let open=[],found=0,mv=0;const A=$('arena');
+A.innerHTML=head(i)+'<p>Ion belgisi va uning nomini juftlang.</p><div class="mem">'+cards.map((c,j)=>`<button data-j="${j}">?</button>`).join('')+'</div><p id="mv"></p>';
+A.querySelectorAll('.mem button').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;if(open.length>1||b.classList.contains('up')||b.classList.contains('done'))return;
+b.textContent=cards[j][0];b.classList.add('up');open.push(j);
+if(open.length==2){mv++;const[a,c]=open;
+if(cards[a][1]==cards[c][1]){A.querySelectorAll('.up').forEach(x=>{x.classList.remove('up');x.classList.add('done')});open=[];found++;
+if(found==MEM.length){const p=Math.max(10,80-mv*4);addScore(p);$('mv').innerHTML=`🎉 Yutdingiz! ${mv} urinish, +${p} ball <button onclick="start(${i})">Qayta</button>`}}
+else setTimeout(()=>{A.querySelectorAll('.up').forEach(x=>{x.classList.remove('up');x.textContent='?'});open=[]},800)}})}
+
+function hangman(i){const[w,h]=WORDS[Math.floor(Math.random()*WORDS.length)];let g=new Set(),lives=6;const A=$('arena'),L='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+function r(){const sh_=w.split('').map(c=>g.has(c)?c:'_').join(' ');const win=!sh_.includes('_');
+if(win||lives<=0){if(win)addScore(lives*5+10);A.innerHTML=head(i)+`<p style="font-size:28px;letter-spacing:4px">${w}</p><p>${win?'🎉 To‘g‘ri!':'😢 Yutqazdingiz'}</p><button onclick="start(${i})">Yana</button>`;return}
+A.innerHTML=head(i)+`<p>Ma’nosi: <b>${h}</b></p><p style="font-size:30px;letter-spacing:6px">${sh_}</p><p>❤️ ${lives}</p>`+L.map(c=>`<button style="margin:2px;padding:7px 10px" ${g.has(c)?'disabled':''} data-c="${c}">${c}</button>`).join('');
+A.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const c=b.dataset.c;g.add(c);if(!w.includes(c))lives--;r()})}
+r()}
+
+function formula(i){let items=sh(FORM),k=0,s=0;const A=$('arena');
+(function show(){if(k>=items.length){addScore(s*10);A.innerHTML=head(i)+`<p>Natija: ${s}/${items.length} (+${s*10})</p><button onclick="start(${i})">Qayta</button>`;return}
+const q=items[k];A.innerHTML=head(i,`(${k+1}/${items.length})`)+`<p>Hosil bo‘ladigan birikma formulasi: <b>${q[0]}</b></p>`+sh(q[1].map((o,j)=>j)).map(j=>`<button class="opt" data-j="${j}">${q[1][j]}</button>`).join('');
+A.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;A.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+if(j==q[2]){s++;b.classList.add('ok')}else{b.classList.add('no');A.querySelector(`[data-j="${q[2]}"]`).classList.add('ok')}
+setTimeout(()=>{k++;show()},900)})})()}
+
+function ordering(i){let pool=sh(ORDER.map((t,n)=>n)),pick=[],A=$('arena');
+function r(){if(pick.length==ORDER.length){const ok=pick.every((v,n)=>v==n);if(ok)addScore(50);A.innerHTML=head(i)+`<p>${ok?'🎉 To‘g‘ri tartib! +50 ball':'❌ Noto‘g‘ri. To‘g‘ri tartib:'}</p><ol>${ORDER.map(x=>`<li>${x}</li>`).join('')}</ol><button onclick="start(${i})">Qayta</button>`;return}
+A.innerHTML=head(i)+'<p>Tabiiy filtrlash bosqichlarini to‘g‘ri tartibda bosing:</p><p>'+pool.filter(n=>!pick.includes(n)).map(n=>`<span class="chip" data-n="${n}">${ORDER[n]}</span>`).join('')+`</p><p><b>Tanlandi:</b> ${pick.map(n=>ORDER[n]).join(' → ')}</p>`;
+A.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{pick.push(+c.dataset.n);r()})}
+r()}
+menu();
+</script></body></html>
